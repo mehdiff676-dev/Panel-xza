@@ -11,7 +11,7 @@ from datetime import datetime, timedelta
 from flask import Flask, render_template, request, redirect, url_for, session, jsonify
 
 # إعدادات البوت التلجرام
-TOKEN = "7534513174:AAGJch5n9wpye0eAz4FETpa839L9SvOKDa8"
+TOKEN = "7893734656:AAFKn1K_SfPNJMY0nFx_91zIxpSs3QHfnak"
 bot = telebot.TeleBot(TOKEN)
 
 # إعدادات لوحة التحكم

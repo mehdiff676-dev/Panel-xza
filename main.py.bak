@@ -131,7 +131,7 @@ def init_db():
     
     # تهيئة فريق العمل
     default_team = [
-        ('XZA TEAM', 'المطور الرئيسي', 'https://t.me/+OeUOmMFC7eg0NDhk')
+        ('BLRXH4RDIXX', 'المطور الرئيسي', 'https://t.me/BLRXH4RDIXX')
     ]
     
     for member in default_team:
@@ -170,7 +170,17 @@ def get_default_welcome_message():
 - يمكن استخدام أي رقم لاعب صحيح
 - الأوامر تعمل في المجموعات المسموحة فقط
 - لكل UID يمكن إرسال إعجابات أو زيارات مرة واحدة فقط كل 24 ساعة
-- للاستفسارات: [XZA TEAM](https://t.me/+OeUOmMFC7eg0NDhk)
+- للاستفسارات: [BLRXH4RDIXX](https://t.me/BLRXH4RDIXX)
+
+🔥 *مميزات البوت:*
+✔ إرسال إعجابات فورية
+✔ إرسال زيارات فورية
+✔ عرض معلومات اللاعب كاملة مع الزي
+✔ التحقق من حالة الحظر
+✔ دعم متعدد اللغات
+✔ سرعة في التنفيذ
+
+📅 *آخر تحديث: 2025-9-8*
     """
 
 # تسجيل الأحداث
@@ -739,7 +749,7 @@ def send_like(message):
                     f"❤️ الإعجابات السابقة: {json_data.get('LikesbeforeCommand', 0)}\n"
                     f"👍 الإعجابات المضافة: {json_data.get('LikesGivenByAPI', 100)}\n"
                     f"❤️ الإجمالي الآن: {json_data.get('LikesafterCommand', 0)}\n\n"
-                    "📢 [قناة البوت](https://t.me/+OeUOmMFC7eg0NDhk)"
+                    "📢 [قناة البوت](https://t.me/FREELIKESBLRX)"
                 )
                 
                 bot.edit_message_text(success_message, chat_id=message.chat.id, 
@@ -791,7 +801,7 @@ def send_visit(message):
                     f"👁 الزيارات السابقة: {json_data.get('VisitsbeforeCommand', 0)}\n"
                     f"👣 الزيارات المضافة: {json_data.get('VisitsGivenByAPI', 100)}\n"
                     f"👁 الإجمالي الآن: {json_data.get('VisitsafterCommand', 0)}\n\n"
-                    "📢 [قناة البوت](https://t.me/+OeUOmMFC7eg0NDhk)"
+                    "📢 [قناة البوت](https://t.me/FREELIKESBLRX)"
                 )
                 
                 bot.edit_message_text(success_message, chat_id=message.chat.id, 
@@ -866,7 +876,7 @@ def player_info(message):
                     f"❤️ الإعجابات: {likes}\n"
                     f"👥 العشيرة: {clan_name}\n"
                     f"📝 البايو: {signature}\n\n"
-                    "📢 [XZA TEAM](https://t.me/+OeUOmMFC7eg0NDhk)"
+                    "📢 [BLRXH4RDIXX](https://t.me/BLRXH4RDIXX)"
                 )
                 
                 # إرسال المعلومات النصية أولاً
@@ -936,19 +946,19 @@ def handle_check_command(message):
                     f"📊 *المستوى:* `{ban_info.get('level', 'N/A')}`\n"
                     f"🌍 *المنطقة:* `{ban_info.get('region', 'N/A')}`\n"
                     f"🔒 *الحالة:* `{ban_info.get('status', 'N/A')}`\n\n"
-                    "📢 [XZA TEAM](https://t.me/+OeUOmMFC7eg0NDhk)"
+                    "📢 [BLRXH4RDIXX](https://t.me/BLRXH4RDIXX)"
                 )
             else:
                 status_msg = (
                     "✅ *هذا اللاعب غير محظور للزيارة*\n\n"
                     f"🆔 *UID:* `{uid}`\n\n"
-                    "📢 [XZA TEAM](https://t.me/+OeUOmMFC7eg0NDhk)"
+                    "📢 [BLRXH4RDIXX](https://t.me/BLRXH4RDIXX)"
                 )
         except:
             status_msg = (
                 "⚠️ *تعذر التحقق من حالة الحظر*\n\n"
                 f"🆔 *UID:* `{uid}`\n\n"
-                "📢 [XZA TEAM](https://t.me/+OeUOmMFC7eg0NDhk)"
+                "📢 [BLRXH4RDIXX](https://t.me/BLRXH4RDIXX)"
             )
 
         try:
@@ -977,7 +987,7 @@ def panel_info(message):
         "بيانات الدخول:\n"
         f"👤 اسم المستخدم: `{ADMIN_USERNAME}`\n"
         f"🔑 كلمة المرور: `{ADMIN_PASSWORD}`\n\n"
-        "📢 [XZA TEAM](https://t.me/+OeUOmMFC7eg0NDhk)"
+        "📢 [BLRXH4RDIXX](https://t.me/BLRXH4RDIXX)"
     )
     bot.send_message(message.chat.id, panel_msg, parse_mode="Markdown")
 
